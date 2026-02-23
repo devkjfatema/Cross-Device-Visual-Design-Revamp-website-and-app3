@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResearchCollab</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"  />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+
+      <!-- Logo -->
+
+      <a class="navbar-brand d-flex align-items-center" href="#" style="text-decoration: none; display: flex !important; align-items: center !important;">
+        <img src="img/logo.png" alt="ResearchCollab Logo" 
+       style="width: 150px !important; height: auto !important; max-height: 35px; object-fit: contain; display: block;"> 
+      </a>
+
+      <!-- Mobile Toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+        <ul class="navbar-nav align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="#">Discovery Hub</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Outline Generator</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Mind Map</a>
+          </li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-primary custom-btn" href="#">Get Started</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+</header>
+<!-- ===== Hero Section ===== -->
+<section class="hero-section">
+  <canvas id="particleCanvas"></canvas>
+
+  <div class="container hero-content text-center">
+    <h1 class="display-5 fw-bold">Accelerate Research Discovery</h1>
+    <p class="lead text-light opacity-75">
+      AI-powered collaboration platform for researchers worldwide
+    </p>
+
+    <!-- Search Bar -->
+    <div class="search-box mx-auto mt-4">
+      <input type="text" class="form-control" placeholder="Search research topics, papers, or collaborators">
+      <button class="btn btn-warning">Search</button>
+    </div>
+
+    <!-- Tags -->
+    <div class="mt-4 d-flex flex-wrap justify-content-center gap-2">
+      <span class="badge bg-primary-subtle text-primary">Machine Learning</span>
+      <span class="badge bg-primary-subtle text-primary">Climate Science</span>
+      <span class="badge bg-primary-subtle text-primary">Quantum Computing</span>
+      <span class="badge bg-primary-subtle text-primary">Neuroscience</span>
+      <span class="badge bg-primary-subtle text-primary">Biotechnology</span>
+    </div>
+
+    <!-- Stats Box -->
+    <div class="stats-box mt-5 mx-auto">
+      <div class="row text-center">
+        <div class="col-md-4">
+          <h4>10K+</h4>
+          <small>Papers Analyzed</small>
+        </div>
+        <div class="col-md-4 border-start border-end">
+          <h4>500+</h4>
+          <small>Institutions</small>
+        </div>
+        <div class="col-md-4">
+          <h4>Real-time</h4>
+          <small>Collaboration</small>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Feature Section -->
+
+  <section class="features-section py-5">
+  <div class="container position-relative">
+
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-white">Powerful Features for Modern Research</h2>
+      <p class="text-light opacity-75">
+        Everything you need to accelerate your research workflow and collaborate
+        effectively with peers worldwide
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-card">
+          <div class="icon-box">
+            <i class="bi bi-file-earmark-text"></i>
+          </div>
+          <h5>AI Outline Generation</h5>
+          <p>
+            Transform research topics into structured outlines instantly with
+            advanced AI algorithms trained on academic papers.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-card">
+          <div class="icon-box">
+            <i class="bi bi-diagram-3"></i>
+          </div>
+          <h5>Mind Mapping</h5>
+          <p>
+            Visualize complex research connections with interactive mind maps
+            that adapt to your thinking process.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-card">
+          <div class="icon-box">
+            <i class="bi bi-search"></i>
+          </div>
+          <h5>Discovery Hub</h5>
+          <p>
+            Explore cutting-edge research papers and discover collaboration
+            opportunities across disciplines.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-card">
+          <div class="icon-box">
+            <i class="bi bi-people"></i>
+          </div>
+          <h5>Real-time Collaboration</h5>
+          <p>
+            Work seamlessly with researchers worldwide through synchronized
+            editing and instant communication.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- How it work -->
+
+  <section class="how-section py-5">
+  <div class="container">
+
+    <!-- Section Title -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-white">How It Works</h2>
+      <p class="text-light opacity-75">
+        From idea to collaboration in four simple steps
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Step 1 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="how-card text-center">
+          <div class="step-icon">
+            <i class="bi bi-pencil-square"></i>
+          </div>
+          <span class="step-number">01</span>
+          <h5>Enter Topic</h5>
+          <p>Start by entering your research topic or question</p>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="how-card text-center">
+          <div class="step-icon">
+            <i class="bi bi-cpu"></i>
+          </div>
+          <span class="step-number">02</span>
+          <h5>AI Analyzes</h5>
+          <p>Our AI processes thousands of papers to understand context</p>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="how-card text-center">
+          <div class="step-icon">
+            <i class="bi bi-file-earmark-text"></i>
+          </div>
+          <span class="step-number">03</span>
+          <h5>Generate Outline</h5>
+          <p>Receive a structured research outline with key points</p>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="how-card text-center">
+          <div class="step-icon">
+            <i class="bi bi-share"></i>
+          </div>
+          <span class="step-number">04</span>
+          <h5>Collaborate</h5>
+          <p>Share and refine with your research team in real-time</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- testimonial section -->
+
+    <section class="testimonial-section py-5">
+  <div class="container">
+
+    <!-- Section Title -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-white">Trusted by Researchers Worldwide</h2>
+      <p class="text-light opacity-75">
+        See what leading researchers are saying about ResearchCollab.ai
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Testimonial 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="d-flex align-items-center mb-3">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" class="profile-img" alt="">
+            <div class="ms-3">
+              <h6 class="mb-0">Dr. Sarah Chen</h6>
+              <small class="text-light opacity-75">MIT - Computer Science</small>
+            </div>
+          </div>
+
+          <div class="stars mb-3">
+            ★★★★★
+          </div>
+
+          <p>
+            “ResearchCollab.ai has transformed how our team approaches literature
+            reviews. What used to take weeks now takes hours.”
+          </p>
+        </div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="d-flex align-items-center mb-3">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" class="profile-img" alt="">
+            <div class="ms-3">
+              <h6 class="mb-0">Prof. James Martinez</h6>
+              <small class="text-light opacity-75">Stanford University - Physics</small>
+            </div>
+          </div>
+
+          <div class="stars mb-3">
+            ★★★★★
+          </div>
+
+          <p>
+            “The mind mapping feature helps visualize complex quantum theories
+            in ways I never thought possible. Absolutely revolutionary.”
+          </p>
+        </div>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="d-flex align-items-center mb-3">
+            <img src="https://randomuser.me/api/portraits/women/65.jpg" class="profile-img" alt="">
+            <div class="ms-3">
+              <h6 class="mb-0">Dr. Emily Watson</h6>
+              <small class="text-light opacity-75">Oxford - Neuroscience</small>
+            </div>
+          </div>
+
+          <div class="stars mb-3">
+            ★★★★★
+          </div>
+
+          <p>
+            “Collaboration across continents has never been easier. The real-time
+            features keep our international team perfectly synchronized.”
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!--CTA (Call To Action) section. -->
+
+    <section class="cta-section py-5">
+  <div class="container">
+    <div class="cta-box text-center mx-auto">
+      <h2 class="fw-bold text-white">
+        Ready to Transform Your Research?
+      </h2>
+
+      <p class="text-light opacity-75 mt-3">
+        Join thousands of researchers who are accelerating their discoveries
+        with AI-powered collaboration tools
+      </p>
+
+      <a href="#" class="btn cta-btn mt-4">
+        Get Started Free
+      </a>
+
+      <p class="small text-light opacity-50 mt-3">
+        No credit card required • Free forever plan available
+      </p>
+    </div>
+  </div>
+</section>
+
+        <!-- Footer section -->
+
+    <footer class="py-5 mt-5" style="border-top: 1px solid rgba(255,255,255,0.1);">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="footer-brand d-flex align-items-center mb-3">
+          <img src="img/logo.png" alt="Logo" 
+       style="width: 150px; height: auto; object-fit: contain; display: block;">
+          
+        </div>
+        <p class="footer-text">
+          AI-powered research collaboration platform for the modern researcher
+        </p>
+      </div>
+
+      <!-- Product -->
+      <div class="col-lg-2 col-md-6">
+        <h6 class="footer-title">Product</h6>
+        <ul class="footer-links">
+          <li><a href="#">Discovery Hub</a></li>
+          <li><a href="#">Outline Generator</a></li>
+          <li><a href="#">Mind Map</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+
+      <!-- Resources -->
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-title">Resources</h6>
+        <ul class="footer-links">
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">API Reference</a></li>
+          <li><a href="#">Tutorials</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-title">Company</h6>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <hr class="footer-divider my-4">
+
+    <!-- Bottom -->
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0 footer-copy">
+        © 2026 ResearchCollab.ai. All rights reserved. • Develoed by KF Fatema.
+      </p>
+
+      <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="test.js"></script>
+
+</body>
+</html>
